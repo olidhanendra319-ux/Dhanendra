@@ -1,0 +1,215 @@
+
+/* General Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #102a43;
+    color: white;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.navbar h2 {
+    color: #38bdf8;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #38bdf8;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(120deg, #102a43, #2563eb);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: #0ea5e9;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #0369a1;
+}
+
+/* General Sections */
+.section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    color: #102a43;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.section > p {
+    max-width: 850px;
+    margin: auto;
+}
+
+/* Member Cards */
+.members-section {
+    background-color: #eaf1f8;
+}
+
+.member-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.member-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.member-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.member-card img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.member-card h3 {
+    color: #102a43;
+    margin-top: 15px;
+}
+
+.member-card p {
+    color: #666;
+}
+
+/* Individual Profile */
+.profile-section {
+    padding: 60px 20px;
+}
+
+.profile-card {
+    background-color: white;
+    max-width: 750px;
+    margin: auto;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+}
+
+.profile-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 20px;
+    border: 5px solid #0ea5e9;
+}
+
+.profile-card h1 {
+    text-align: center;
+    color: #102a43;
+}
+
+.profile-card h3 {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.profile-card h2 {
+    color: #2563eb;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.profile-card p,
+.profile-card li {
+    color: #555;
+}
+
+.profile-card ul {
+    padding-left: 25px;
+}
+
+/* Footer */
+footer {
+    background-color: #102a43;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Mobile Responsive Design */
+@media screen and (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .navbar a {
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .profile-card {
+        padding: 25px;
+    }
+
+    .member-container {
+        grid-template-columns: 1fr;
+    }
+}
